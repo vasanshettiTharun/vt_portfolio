@@ -1,284 +1,504 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>THARUN - Portfolio</title>
-  <link rel="stylesheet" href="styles.css" />
+  <title>Vasanshetti Tharun | Full-Stack Software Developer</title>
+  <meta name="description"
+    content="Vasanshetti Tharun is a Full-Stack Software Developer in Hyderabad with 2+ years of experience building web and mobile apps with React, React Native, TypeScript, Node.js and ASP.NET Core." />
+  <meta property="og:title" content="Vasanshetti Tharun | Full-Stack Software Developer" />
+  <meta property="og:description"
+    content="React, React Native, TypeScript, Node.js, ASP.NET Core. Web and mobile apps shipped from concept to App Store and Google Play." />
+  <meta property="og:image" content="https://vasanshettitharun.github.io/vt_portfolio/images/home-profile.png" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0b12" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' x2='1'><stop offset='0' stop-color='%23ffb147'/><stop offset='.5' stop-color='%23ff6c63'/><stop offset='1' stop-color='%23b86adf'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='%230b0b12'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='800' font-size='28' fill='url(%23g)'>VT</text></svg>" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved / preferred theme before paint to avoid a flash
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
 </head>
 
 <body>
-  <div class="main">
-    <div class="sidebar">
-      <div class="logo">VT</div>
-      <nav>
-        <ul>
-          <li>
-            <a href="#home"><i class="fas fa-home"></i><span> Home</span></a>
-          </li>
-          <li>
-            <a href="#about"><i class="fas fa-user"></i><span> About</span></a>
-          </li>
-          <li>
-            <a href="#services"><i class="fa-solid fa-keyboard"></i><span> Services</span></a>
-          </li>
-          <li>
-            <a href="#works"><i class="fas fa-briefcase"></i><span> Works</span></a>
-          </li>
-          <li>
-            <a href="#contact"><i class="fas fa-envelope"></i><span> Contact</span></a>
-          </li>
-        </ul>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo" aria-label="Back to top">VT<span>.</span></a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="assets/Vasanshetti_Tharun_Resume.pdf" class="btn btn-primary btn-sm nav-resume" download>
+          <i class="fa-solid fa-download"></i> Resume
+        </a>
       </nav>
-      <div class="social-media">
-        <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-            class="fa-brands fa-linkedin"></i></a>
-        <a href="https://github.com/vasanshettiTharun" target="_blank"><i class="fa-brands fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-            class="fa-brands fa-instagram"></i></a>
-        <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-            class="fa-brands fa-x-twitter"></i></a>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle light and dark theme">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false"
+          aria-controls="nav-links">
+          <i class="fa-solid fa-bars"></i>
+        </button>
       </div>
-      <footer>
-        <p>&copy; 2024. All rights reserved.</p>
-      </footer>
     </div>
-    <div class="content">
-      <section id="home">
-        <div class="home-content page-1">
-          <div class="home-grettings">
-            <p class="grettings-1">Nice To Meet You</p>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="glow glow-1" aria-hidden="true"></div>
+      <div class="glow glow-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <p class="pill"><span class="dot"></span> Open to new opportunities</p>
+          <h1>Hi, I'm <span class="gradient-text">Vasanshetti Tharun</span></h1>
+          <p class="hero-role">Full-Stack Software Developer</p>
+          <p class="hero-sub">
+            I build and ship scalable web and mobile apps with React, React Native, TypeScript, Node.js and
+            ASP.NET Core, from the first Figma frame to release on the App Store and Google Play.
+          </p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View my work <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="assets/Vasanshetti_Tharun_Resume.pdf" class="btn btn-ghost" download>
+              <i class="fa-solid fa-file-arrow-down"></i> Download resume
+            </a>
           </div>
-          <div class="home-profile">
-            <img src="./images/home-profile.png" alt="Tharun Profile" />
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank" rel="noopener"
+              aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/vasanshettiTharun" target="_blank" rel="noopener" aria-label="GitHub"><i
+                class="fa-brands fa-github"></i></a>
+            <a href="mailto:vasanshettitharun@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://wa.me/918008753534" target="_blank" rel="noopener" aria-label="WhatsApp"><i
+                class="fa-brands fa-whatsapp"></i></a>
+            <span class="hero-loc"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</span>
           </div>
-          <div class="home-details">
-            <h1 style="font-weight: 400">
-              MY NAME IS <br /><strong class="gradient-text">VASANSHETTI <br />THARUN...</strong>
-            </h1>
-            <p>Software Developer specializing in React Native & Web Technologies</p>
-            <div class="home-buttons">
-              <button class="whatsapp">
-                <a href="https://wa.me/918008753534" target="_blank">
-                  Let's talk
-                  <i class="fa-solid fa-comment-dots"></i>
-                </a>
-              </button>
-              <a href="mailto:vasashettitharun@gmail.com" class="email-btn">
-                <i class="fas fa-envelope"></i> Email Me
+        </div>
+
+        <div class="hero-visual reveal">
+          <img src="./images/home-profile.png" alt="Portrait of Vasanshetti Tharun" width="660" height="800" />
+          <div class="float-card fc-1"><i class="fa-brands fa-react"></i> React &amp; React Native</div>
+          <div class="float-card fc-2"><i class="fa-brands fa-app-store-ios"></i> Shipped to stores</div>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats reveal">
+          <li><strong>2+</strong><span>Years of professional experience</span></li>
+          <li><strong>iOS + Android</strong><span>Apps live on the App Store &amp; Google Play</span></li>
+          <li><strong>3 weeks</strong><span>To deliver 2 apps + a website for NearDeals</span></li>
+          <li><strong>Full stack</strong><span>Mobile, web, REST APIs &amp; databases</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div class="about-img reveal">
+          <img src="./images/about-us ic.png" alt="" width="430" height="410" loading="lazy" />
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">About me</p>
+          <h2 class="section-title">Clean, secure and maintainable software, end to end</h2>
+          <p class="lead">
+            I'm a results-driven Full-Stack Software Developer with 2+ years of experience building and
+            shipping web and mobile applications. I design secure REST APIs, optimize database queries and
+            build responsive, offline-capable interfaces, and I've taken apps from concept all the way to the
+            App Store and Google Play.
+          </p>
+          <div class="services">
+            <div class="service">
+              <i class="fa-solid fa-mobile-screen-button"></i>
+              <div>
+                <h3>Mobile apps</h3>
+                <p>Cross-platform React Native apps with offline-first SQLite storage and Fastlane CI/CD.</p>
+              </div>
+            </div>
+            <div class="service">
+              <i class="fa-solid fa-code"></i>
+              <div>
+                <h3>Web apps</h3>
+                <p>Fast, responsive React and TypeScript frontends styled with Tailwind CSS.</p>
+              </div>
+            </div>
+            <div class="service">
+              <i class="fa-solid fa-server"></i>
+              <div>
+                <h3>Backend &amp; APIs</h3>
+                <p>ASP.NET Core and Node.js/Express APIs with authentication, MySQL and MongoDB.</p>
+              </div>
+            </div>
+            <div class="service">
+              <i class="fa-solid fa-pen-ruler"></i>
+              <div>
+                <h3>UI implementation</h3>
+                <p>Pixel-perfect, interactive interfaces built straight from Figma designs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2 class="section-title">Where I've worked</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <article class="card">
+              <header class="tl-head">
+                <div>
+                  <h3>Web &amp; App Frontend Developer</h3>
+                  <p class="company">Hozentra <span class="tag-muted">Freelance</span></p>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="fa-regular fa-calendar"></i> Sep 2026 – Nov 2026</span>
+                  <span><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+                </div>
+              </header>
+              <ul class="bullets">
+                <li>Developed responsive, cross-platform mobile and web frontends with React Native and React.js,
+                  translating client requirements and Figma designs into polished, production-ready interfaces.</li>
+                <li>Built reusable, component-based UI modules with efficient state management and integrated REST
+                  APIs, speeding up development and keeping the codebase maintainable.</li>
+                <li>Delivered projects independently on tight deadlines, handling requirement discussions, testing,
+                  bug fixing and release support while working directly with clients.</li>
+              </ul>
+              <div class="chips"><span>React Native</span><span>React.js</span><span>Tailwind CSS</span></div>
+            </article>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <article class="card">
+              <header class="tl-head">
+                <div>
+                  <h3>Software Developer</h3>
+                  <p class="company">Eleven Software Solutions Pvt Ltd</p>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="fa-regular fa-calendar"></i> Aug 2024 – May 2026</span>
+                  <span><i class="fa-solid fa-location-dot"></i> Hyderabad</span>
+                </div>
+              </header>
+              <ul class="bullets">
+                <li>Designed and integrated a centralized <strong>ASP.NET Core backend</strong> serving both mobile
+                  and web apps, with secure authentication and authorization, consistent data integrity and
+                  synchronized functionality for
+                  <a href="https://www.barelvi.org/home" target="_blank" rel="noopener">Barelvi.org</a> and
+                  <a href="https://www.tajushshariahfoundation.org/home" target="_blank"
+                    rel="noopener">Tajushshariahfoundation.org</a>.
+                </li>
+                <li>Engineered and deployed a <strong>cross-platform mobile app</strong> from concept to production
+                  on the
+                  <a href="https://apps.apple.com/in/app/barelvi-365/id6741889687" target="_blank"
+                    rel="noopener">App Store</a> and
+                  <a href="https://play.google.com/store/apps/details?id=com.barelvi365" target="_blank"
+                    rel="noopener">Google Play</a>, leading architecture, UI, testing and launch.
+                </li>
+                <li>Implemented an <strong>SQLite offline-first</strong> local database with efficient data sync, and
+                  set up automated <strong>Fastlane CI/CD</strong> pipelines for iOS and Android builds, versioning
+                  and releases.</li>
+              </ul>
+              <div class="chips"><span>React Native</span><span>React.js</span><span>TypeScript</span><span>ASP.NET
+                  Core</span><span>SQLite</span><span>Fastlane</span></div>
+            </article>
+          </li>
+
+          <li class="tl-item reveal">
+            <div class="tl-dot"></div>
+            <article class="card">
+              <header class="tl-head">
+                <div>
+                  <h3>Software Developer Intern</h3>
+                  <p class="company">DOC-Q</p>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="fa-regular fa-calendar"></i> Mar 2024 – Aug 2024</span>
+                  <span><i class="fa-solid fa-location-dot"></i> Bangalore</span>
+                </div>
+              </header>
+              <ul class="bullets">
+                <li>Built a high-fidelity mobile app MVP from the ground up in React Native, focusing on component
+                  architecture, state management and solid backend integration.</li>
+                <li>Turned complex Figma designs into pixel-perfect, interactive mobile UI with custom components and
+                  advanced layout techniques.</li>
+                <li>Engineered robust client-side form validation and data handling for critical user inputs.</li>
+              </ul>
+              <div class="chips"><span>React Native</span><span>React.js</span><span>Tailwind CSS</span></div>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2 class="section-title">My toolkit</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Languages</h3>
+            <div class="chips">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>TypeScript</span><span>C</span><span>C++</span><span>Java</span><span>C#</span><span>SQL
+                (MySQL)</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-layer-group"></i></div>
+            <h3>Frameworks &amp; libraries</h3>
+            <div class="chips">
+              <span>React Native</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>ASP.NET
+                Web API</span><span>Tailwind CSS</span><span>Bootstrap</span><span>NativeWind</span><span>SQLite</span>
+            </div>
+          </div>
+          <div class="card skill-card reveal">
+            <div class="skill-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+            <h3>Developer tools</h3>
+            <div class="chips">
+              <span>VS Code</span><span>Cursor</span><span>Claude</span><span>Xcode</span><span>Android
+                Studio</span><span>Visual Studio</span><span>Git</span><span>GitHub</span><span>MySQL
+                Server</span><span>Fastlane</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2 class="section-title">Things I've built</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project card reveal">
+            <div class="project-cover cover-barelvi">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <span>Barelvi 365</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Barelvi 365</h3>
+                <span class="badge">Production</span>
+              </div>
+              <p>Cross-platform mobile app built at Eleven Software, backed by a shared ASP.NET Core API with
+                offline-first SQLite storage and Fastlane release pipelines.</p>
+              <div class="chips"><span>React Native</span><span>ASP.NET Core</span><span>SQLite</span></div>
+              <div class="project-links">
+                <a href="https://apps.apple.com/in/app/barelvi-365/id6741889687" target="_blank" rel="noopener"><i
+                    class="fa-brands fa-app-store-ios"></i> App Store</a>
+                <a href="https://play.google.com/store/apps/details?id=com.barelvi365" target="_blank"
+                  rel="noopener"><i class="fa-brands fa-google-play"></i> Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project-cover cover-neardeals">
+              <i class="fa-solid fa-store"></i>
+              <span>NearDeals</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>NearDeals</h3>
+                <span class="badge">Freelance</span>
+              </div>
+              <p>Delivered in 3 weeks: two React Native mobile apps plus a website for shop registrations.</p>
+              <div class="chips"><span>React Native</span><span>REST APIs</span></div>
+              <div class="project-links">
+                <a href="https://play.google.com/store/apps/details?id=com.neardeals" target="_blank"
+                  rel="noopener"><i class="fa-brands fa-google-play"></i> Google Play</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project-cover cover-cinema">
+              <i class="fa-solid fa-clapperboard"></i>
+              <span>CinemaPlay</span>
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>CinemaPlay</h3>
+                <span class="badge">Web</span>
+              </div>
+              <p>Interactive movie browsing website with real-time search, trailers and a responsive UI.</p>
+              <div class="chips"><span>React.js</span><span>Tailwind CSS</span></div>
+              <div class="project-links">
+                <a href="https://cinemaplay.netlify.app/" target="_blank" rel="noopener"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i> Live site</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card reveal">
+            <div class="project-cover has-img">
+              <img src="./images/Screenshot 2025-12-21 144414.png" alt="Theorist home page showing trending theories"
+                loading="lazy" />
+            </div>
+            <div class="project-body">
+              <div class="project-top">
+                <h3>Theorist</h3>
+                <span class="badge">Web</span>
+              </div>
+              <p>A community platform to post theories, like, comment and share, with a trending section that
+                surfaces the most engaged ideas.</p>
+              <div class="chips"><span>React.js</span><span>Tailwind CSS</span></div>
+              <div class="project-links">
+                <a href="https://theorist.netlify.app/" target="_blank" rel="noopener"><i
+                    class="fa-solid fa-arrow-up-right-from-square"></i> Live site</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Education</p>
+          <h2 class="section-title">Academic background</h2>
+        </div>
+        <div class="edu-grid">
+          <div class="card edu-card reveal">
+            <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div>
+              <span class="edu-year">2024 – 2026</span>
+              <h3>Master's in Computer Applications</h3>
+              <p>Avanthi Postgraduate and Research Academy, Rangareddy</p>
+            </div>
+          </div>
+          <div class="card edu-card reveal">
+            <div class="edu-icon"><i class="fa-solid fa-building-columns"></i></div>
+            <div>
+              <span class="edu-year">2021 – 2024</span>
+              <h3>Bachelor's in Computer Science</h3>
+              <p>Osmania University, Hyderabad</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Let's build something together</h2>
+          <p class="lead">Have a role, a project or just a question? Send a message and I'll get back to you.</p>
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:vasanshettitharun@gmail.com">
+                <i class="fa-solid fa-envelope"></i>
+                <span><small>Email</small>vasanshettitharun@gmail.com</span>
               </a>
-            </div>
-            <div class="contact-info">
-              <p><i class="fas fa-phone"></i> +91 8008753534</p>
-              <p><i class="fas fa-map-marker-alt"></i> Hyderabad, Telangana</p>
-            </div>
-          </div>
+            </li>
+            <li>
+              <a href="tel:+918008753534">
+                <i class="fa-solid fa-phone"></i>
+                <span><small>Phone</small>+91 80087 53534</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/918008753534" target="_blank" rel="noopener">
+                <i class="fa-brands fa-whatsapp"></i>
+                <span><small>WhatsApp</small>Chat with me</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank" rel="noopener">
+                <i class="fa-brands fa-linkedin-in"></i>
+                <span><small>LinkedIn</small>Tharun Vasanshetti</span>
+              </a>
+            </li>
+          </ul>
         </div>
-      </section>
 
-      <section id="about">
-        <div class="about-content">
-          <div class="grettings">
-            <p class="grettings-1">Nice To Meet You</p>
-            <h1>WELCOME TO...</h1>
+        <form class="card contact-form reveal" id="contact-form" action="https://api.web3forms.com/submit"
+          method="POST">
+          <input type="hidden" name="access_key" value="32052beb-4157-4540-aef2-93193529b080" />
+          <input type="hidden" name="subject" value="New message from portfolio" />
+          <input type="checkbox" name="botcheck" class="hidden" style="display:none" tabindex="-1"
+            autocomplete="off" />
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" type="text" name="name" placeholder="Your name" autocomplete="name" required />
           </div>
-          <div class="about-parts">
-            <div class="about-cv">
-              <img src="./images/about-us ic.png" alt="About Tharun" class="aboutuspic" />
-              <h3 class="name gradient-text">VASANSHETTI THARUN</h3>
-              <p class="about-bio">
-                Software Developer with expertise in building cross-platform mobile applications and high-fidelity web
-                MVPs.
-              </p>
-              <div class="education-section">
-                <h4 class="section-title">Education</h4>
-                <div class="edu-item">
-                  <strong>Vivekananda Degree College</strong>
-                  <span>Bachelors in Computer Science (8.36 CGPA)</span>
-                  <small>2021 - 2024</small>
-                </div>
-                <div class="edu-item">
-                  <strong>Sri Chaitanya Junior College</strong>
-                  <span>SSC (85%)</span>
-                  <small>2019 - 2021</small>
-                </div>
-              </div>
-            </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email"
+              required />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">
+            <span class="btn-label">Send message</span> <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-            <div class="skills-experience">
-              <div class="tech-stack">
-                <h2 class="section-title">Technical Skills</h2>
-                <div class="skill-group">
-                  <h3>Languages</h3>
-                  <div class="skill-tags">
-                    <span>Html</span><span>CSS</span><span>JavaScript</span><span>C</span><span>C++</span><span>Java</span><span>C#</span><span>MySQL</span>
-                  </div>
-                </div>
-                <div class="skill-group">
-                  <h3>Technologies & Frameworks</h3>
-                  <div class="skill-tags">
-                    <span>React Native</span><span>React JS</span><span>ASP.NET Web
-                      API</span><span>Tailwind</span><span>Bootstrap</span><span>Native-wind</span><span>SQLite3</span><span>TypeScript</span>
-                  </div>
-                </div>
-                <div class="skill-group">
-                  <h3>Developer Tools</h3>
-                  <div class="skill-tags">
-                    <span>VS Code</span><span>Cursor</span><span>X-Code</span><span>Android
-                      Studio</span><span>Git</span><span>GitHub</span><span>MS Visual Studio</span>
-                  </div>
-                </div>
-              </div>
-
-              <div class="experience-section">
-                <h2 class="section-title">Work Experience</h2>
-                <div class="exp-item">
-                  <div class="exp-header">
-                    <strong>Eleven Software Solutions Pvt Ltd</strong>
-                    <span class="exp-date">Aug 2024 - Present</span>
-                  </div>
-                  <p class="exp-role">Software Developer</p>
-                  <ul>
-                    <li>Developed and launched cross-platform mobile apps on App Store & Play Store.</li>
-                    <li>Optimized performance using SQLite and integrated ASP.NET backends.</li>
-                    <li>Implemented robust Auth mechanisms in ASP.NET Core APIs.</li>
-                  </ul>
-                </div>
-                <div class="exp-item">
-                  <div class="exp-header">
-                    <strong>Doc-Q</strong>
-                    <span class="exp-date">Mar 2024 - Aug 2024</span>
-                  </div>
-                  <p class="exp-role">Web Developer Intern</p>
-                  <ul>
-                    <li>Developed high-fidelity Mobile App MVPs using React Native.</li>
-                    <li>Transformed complex Figma designs into pixel-perfect UI/UX.</li>
-                    <li>Engineered robust client-side form validation and data handling.</li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="services">
-        <div class="services-list">
-          <p class="grettings-1">Services</p>
-          <h1>MY SPECIALTIES</h1>
-          <div class="services-container">
-            <div class="service">
-              <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
-              <h2 class="heading">MOBILE APP DEVELOPMENT</h2>
-              <p>
-                Specializing in React Native for cross-platform iOS and Android apps with offline capabilities and
-                seamless backend integration.
-              </p>
-            </div>
-            <div class="service">
-              <div class="service-icon"><i class="fas fa-code"></i></div>
-              <h2 class="heading">WEB DEVELOPMENT</h2>
-              <p>
-                Building high-performance web applications using React JS, Tailwind CSS, and modern frontend
-                architectures.
-              </p>
-            </div>
-            <div class="service">
-              <div class="service-icon"><i class="fas fa-server"></i></div>
-              <h2 class="heading">BACKEND INTEGRATION</h2>
-              <p>
-                Expertise in ASP.NET Core APIs, user authentication, and database management with SQLite and MySQL.
-              </p>
-            </div>
-            <div class="service">
-              <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
-              <h2 class="heading">UI/UX IMPLEMENTATION</h2>
-              <p>
-                Translating complex Figma designs into pixel-perfect, interactive, and responsive user interfaces.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="works">
-        <div class="projects">
-          <p class="grettings-1">work</p>
-          <h2>RECENT PROJECTS</h2>
-          <div class="project-content">
-            <div class="project">
-              <div class="project-img">
-                <img src="./images/Screenshot 2025-12-21 144414.png" alt="Theorist Project" />
-                <div class="project-overlay">
-                  <a href="https://theorist.netlify.app/" target="_blank" class="view-btn">View Live</a>
-                </div>
-              </div>
-              <div class="project-info">
-                <h3 class="project-title">Theorist</h3>
-                <p class="project-desc">A platform for posting theories and engaging in community discussions with likes
-                  and comments.</p>
-                <div class="project-tech">
-                  <span>React JS</span><span>Tailwind</span>
-                </div>
-              </div>
-            </div>
-            <div class="project">
-              <div class="project-img">
-                <img src="./images/Screenshot 2024-05-30 111814.png" alt="Goku.to Project" />
-                <div class="project-overlay">
-                  <a href="https://vasanshettitharun.github.io/basic-movies-website/" target="_blank"
-                    class="view-btn">View Live</a>
-                </div>
-              </div>
-              <div class="project-info">
-                <h3 class="project-title">Goku.to</h3>
-                <p class="project-desc">Interactive movie information website with real-time search and detailed
-                  synopsis.</p>
-                <div class="project-tech">
-                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact">
-        <div class="contact-section">
-          <div class="contact-info">
-            <p class="grettings-1">contact</p>
-            <h1>REACH ME OUT</h1>
-            <p style="font-weight: bold">vasanshettitharun@gmail.com</p>
-            <div class="social-links">
-              <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-                  class="fa-brands fa-linkedin"></i></a>
-              <a href="https://github.com/vasanshettiTharun" target="_blank"><i class="fa-brands fa-github"></i></a>
-              <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-                  class="fa-brands fa-instagram"></i></a>
-              <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-                  class="fa-brands fa-x-twitter"></i></a>
-              <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank"><i
-                  class="fa-brands fa-facebook"></i></a>
-            </div>
-          </div>
-          <div class="contact-form">
-            <h2>FOR CONTACT?</h2>
-            <form action="https://api.web3forms.com/submit" method="POST">
-              <input type="hidden" name="access_key" value="32052beb-4157-4540-aef2-93193529b080" />
-              <input type="text" name="name" placeholder="Name" required />
-              <input type="email" name="email" placeholder="Email" required />
-              <textarea name="message" placeholder="Message" required></textarea>
-              <button type="submit">Submit now</button>
-            </form>
-          </div>
-        </div>
-      </section>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Vasanshetti Tharun</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/tharun-vasanshetti-655555283/" target="_blank" rel="noopener"
+          aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/vasanshettiTharun" target="_blank" rel="noopener" aria-label="GitHub"><i
+            class="fa-brands fa-github"></i></a>
+        <a href="mailto:vasanshettitharun@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
     </div>
-  </div>
+  </footer>
+
+  <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
   <script src="scripts.js"></script>
 </body>
 
