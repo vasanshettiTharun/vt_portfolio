@@ -24,7 +24,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=2" />
   <script>
     // Apply saved / preferred theme before paint to avoid a flash
     (function () {
@@ -32,6 +32,8 @@
       if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', t);
       document.documentElement.classList.add('js');
+      // Failsafe: if the script never runs, show everything anyway
+      setTimeout(function () { if (!window.__vtReady) document.documentElement.classList.remove('js'); }, 2500);
     })();
   </script>
 </head>
@@ -499,7 +501,7 @@
 
   <a href="#home" class="to-top" id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
 
-  <script src="scripts.js"></script>
+  <script src="scripts.js?v=2"></script>
 </body>
 
 </html>

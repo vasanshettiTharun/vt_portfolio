@@ -1,3 +1,5 @@
+window.__vtReady = true;
+
 document.addEventListener('DOMContentLoaded', () => {
   const root = document.documentElement;
   const nav = document.getElementById('nav');
